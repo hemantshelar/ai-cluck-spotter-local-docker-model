@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ChickenDetectionApp.Application/1.0.0": {
+        "dependencies": {
+          "ChickenDetectionApp.Core": "1.0.0"
+        },
+        "runtime": {
+          "ChickenDetectionApp.Application.dll": {}
+        }
+      },
+      "ChickenDetectionApp.Core/1.0.0": {
+        "runtime": {
+          "ChickenDetectionApp.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ChickenDetectionApp.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ChickenDetectionApp.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

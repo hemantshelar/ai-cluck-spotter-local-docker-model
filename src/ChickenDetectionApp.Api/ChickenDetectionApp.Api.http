@@ -1,0 +1,6 @@
+@ChickenDetectionApp.Api_HostAddress = http://localhost:5140
+
+GET {{ChickenDetectionApp.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

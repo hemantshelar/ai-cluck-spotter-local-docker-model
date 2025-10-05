@@ -1,0 +1,12 @@
+C:\Users\User\code\mygithub\ai-cluck-spotter-local-docker-model\src\ChickenDetectionApp.Core\bin\Debug\net9.0\ChickenDetectionApp.Core.deps.json
+C:\Users\User\code\mygithub\ai-cluck-spotter-local-docker-model\src\ChickenDetectionApp.Core\bin\Debug\net9.0\ChickenDetectionApp.Core.dll
+C:\Users\User\code\mygithub\ai-cluck-spotter-local-docker-model\src\ChickenDetectionApp.Core\bin\Debug\net9.0\ChickenDetectionApp.Core.pdb
+C:\Users\User\code\mygithub\ai-cluck-spotter-local-docker-model\src\ChickenDetectionApp.Core\obj\Debug\net9.0\ChickenDetectionApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\code\mygithub\ai-cluck-spotter-local-docker-model\src\ChickenDetectionApp.Core\obj\Debug\net9.0\ChickenDetectionApp.Core.AssemblyInfoInputs.cache
+C:\Users\User\code\mygithub\ai-cluck-spotter-local-docker-model\src\ChickenDetectionApp.Core\obj\Debug\net9.0\ChickenDetectionApp.Core.AssemblyInfo.cs
+C:\Users\User\code\mygithub\ai-cluck-spotter-local-docker-model\src\ChickenDetectionApp.Core\obj\Debug\net9.0\ChickenDetectionApp.Core.csproj.CoreCompileInputs.cache
+C:\Users\User\code\mygithub\ai-cluck-spotter-local-docker-model\src\ChickenDetectionApp.Core\obj\Debug\net9.0\ChickenDetectionApp.Core.sourcelink.json
+C:\Users\User\code\mygithub\ai-cluck-spotter-local-docker-model\src\ChickenDetectionApp.Core\obj\Debug\net9.0\ChickenDetectionApp.Core.dll
+C:\Users\User\code\mygithub\ai-cluck-spotter-local-docker-model\src\ChickenDetectionApp.Core\obj\Debug\net9.0\refint\ChickenDetectionApp.Core.dll
+C:\Users\User\code\mygithub\ai-cluck-spotter-local-docker-model\src\ChickenDetectionApp.Core\obj\Debug\net9.0\ChickenDetectionApp.Core.pdb
+C:\Users\User\code\mygithub\ai-cluck-spotter-local-docker-model\src\ChickenDetectionApp.Core\obj\Debug\net9.0\ref\ChickenDetectionApp.Core.dll
