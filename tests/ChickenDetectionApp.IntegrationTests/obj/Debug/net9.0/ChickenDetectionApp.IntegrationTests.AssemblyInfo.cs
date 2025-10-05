@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ChickenDetectionApp.IntegrationTests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cd6ec240dbb5437b2650d6397f2c3b7fe9b35f2e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+badf2c58962781abf7f5213271e35f0c348292f1")]
 [assembly: System.Reflection.AssemblyProductAttribute("ChickenDetectionApp.IntegrationTests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ChickenDetectionApp.IntegrationTests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
