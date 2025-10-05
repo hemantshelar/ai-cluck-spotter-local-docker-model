@@ -683,6 +683,7 @@
         }
       },
       "System.Reflection.Metadata/1.6.0": {},
+      "System.Text.Json/9.0.9": {},
       "xunit/2.9.2": {
         "dependencies": {
           "xunit.analyzers": "1.16.0",
@@ -751,7 +752,11 @@
       },
       "ChickenDetectionApp.Application/1.0.0": {
         "dependencies": {
-          "ChickenDetectionApp.Core": "1.0.0"
+          "ChickenDetectionApp.Core": "1.0.0",
+          "Microsoft.Extensions.Hosting": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Options": "9.0.9",
+          "System.Text.Json": "9.0.9"
         },
         "runtime": {
           "ChickenDetectionApp.Application.dll": {
@@ -1059,6 +1064,13 @@
       "sha512": "sha512-COC1aiAJjCoA5GBF+QKL2uLqEBew4JsCkQmoHKbN3TlOZKa2fKLz5CpiRQKDz0RsAOEGsVKqOD5bomsXq/4STQ==",
       "path": "system.reflection.metadata/1.6.0",
       "hashPath": "system.reflection.metadata.1.6.0.nupkg.sha512"
+    },
+    "System.Text.Json/9.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NEnpppwq67fRz/OvQRxsEMgetDJsxlxpEsAFO/4PZYbAyAMd4Ol6KS7phc8uDoKPsnbdzRLKobpX303uQwCqdg==",
+      "path": "system.text.json/9.0.9",
+      "hashPath": "system.text.json.9.0.9.nupkg.sha512"
     },
     "xunit/2.9.2": {
       "type": "package",
